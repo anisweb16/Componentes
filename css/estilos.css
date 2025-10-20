@@ -1,0 +1,110 @@
+/* --- ESTILO GENERAL --- */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* --- HEADER --- */
+header {
+  background-color: #003366;
+  color: white;
+  padding: 15px 0;
+  text-align: center;
+}
+
+header .logo h1 {
+  margin: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* --- MAIN --- */
+.contenedor {
+  width: 80%;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.bienvenida {
+  text-align: center;
+}
+
+.boton {
+  background-color: #0078d7;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.boton:hover {
+  background-color: #005fa3;
+}
+
+.servicios ul {
+  list-style: none;
+  padding: 0;
+}
+
+.servicios li {
+  padding: 8px 0;
+  font-size: 18px;
+}
+
+/* --- FORMULARIO --- */
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #003366;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+/* --- FOOTER --- */
+footer {
+  text-align: center;
+  background-color: #003366;
+  color: white;
+  padding: 15px 0;
+  margin-top: 40px;
+}
+
+footer a {
+  color: #aad4ff;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
